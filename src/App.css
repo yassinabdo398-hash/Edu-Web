@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme{
+  --color-main: rgb(251, 88, 121);;
+  --color-offmain :rgb(206, 73, 99) ;
+  --color-offwhite: #efefef;
+}
+
+*{
+
+  scroll-behavior: smooth;
+}
+body{
+  margin: 0;
+  padding: 0;
+  border-radius: 0%;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+a{
+  text-decoration: none;
+}
+
+nav ul li a , .account .login{
+  font-size: 1.06em;
+  transition:all 0.3s ease;
+}
+
+nav ul li a:hover , .account .login:hover {
+  color: rgb(251, 88, 121);
+}
+
+
+
+
